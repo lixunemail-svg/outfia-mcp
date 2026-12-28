@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lixunemail-svg/outfia-mcp",
+  "title": "Outfia",
+  "description": "AI virtual try-on, outfit and hairstyle changer, ghost mannequin shots and outfit ideas.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.outfia.io/mcp",
+  "repository": {
+    "url": "https://github.com/lixunemail-svg/outfia-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.outfia.io/mcp"
+    }
+  ]
+}
